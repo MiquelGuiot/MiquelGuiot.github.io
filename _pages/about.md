@@ -22,7 +22,7 @@ Outside of research, I like reading novels and short stories, watching movies, r
 
 * **Information-theoretic Strong Traceable Secret Sharing Schemes**  
   Oriol Farràs, <ins>Miquel Guiot</ins>  
-  *Asiacrypt 2026* — [Paper](https://eprint.iacr.org/2026/435)
+  *Asiacrypt 2026* — [Paper](https://eprint.iacr.org/2026/435) • [Slides](https://iacr.org/submit/files/slides/2026/asiacrypt/asiacrypt2026/223/223_slides.pdf)
 
 * **Revisiting Beimel-Weinreb Weighted Threshold Secret Sharing Schemes**  
   Oriol Farràs, <ins>Miquel Guiot</ins>  
@@ -34,7 +34,7 @@ Outside of research, I like reading novels and short stories, watching movies, r
 
 * **Improving the Selection Rule of Correlation Attacks for Remote Power Analysis**  
   Oriol Farràs, Vincent Grosso, <ins>Miquel Guiot</ins>, Carlos Andrés Lara Niño  
-  *CHES 2026* — [Paper](https://eprint.iacr.org/2025/1290)
+  *CHES 2026* — [Paper](https://eprint.iacr.org/2025/1290) • [Slides](https://iacr.org/submit/files/slides/2026/tches/tches2026/1_66/1_66_slides.pdf)
 
 * **Reducing the Share Size of Weighted Threshold Secret Sharing Schemes via Chow Parameters Approximation**  
   Oriol Farràs, <ins>Miquel Guiot</ins>  
@@ -54,7 +54,12 @@ Outside of research, I like reading novels and short stories, watching movies, r
 
 ## Talks
 
+* **Information-theoretic Strong Traceable Secret Sharing Schemes**
+  * [Asiacrypt 2026](https://asiacrypt.iacr.org/2026/), Hong Kong, December 2026
+  * [RUC](https://en.ruc.edu.cn/), Beijing, December 2026
+
 * **Revisiting Beimel-Weinreb Weighted Threshold Secret Sharing Schemes**
+  * [RUC](https://en.ruc.edu.cn/), Beijing, December 2026
   * [CSF 2026](https://csf2026.ieee-security.org/), Lisboa, July 2026 
 
 * **Traceable Secret Sharing Schemes for General Access Structures**
